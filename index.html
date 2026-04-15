@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
+        url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: #0d0d0d;
+    color: #e6e6fa;
+}
+
+header {
+    background-color: rgba(20, 20, 20, 0.9);
+    text-align: center;
+    padding: 30px;
+    border-bottom: 2px solid #7790d6;
+    backdrop-filter: blur(6px);
+}
+
+nav {
+    background-color: rgba(17, 17, 17, 0.9);
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(6px);
+}
+
+nav a {
+    color: #e6e6fa;
+    margin: 0 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #2a3d66;
+}
+
+section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: rgba(26, 26, 26, 0.85);
+    border: 2px solid #7790d6;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.groove {
+    border-style: groove;
+}
+
+.ridge {
+    border-style: ridge;
+}
+
+.two {
+    border-style: solid;
+    border-width: medium;
+}
+
+.one {
+    border-style: solid;
+    border-color: #7da6ff;
+}
+
+.three {
+    border-style: dotted;
+    border-color: #aad6ff;
+}
+
+.left-border {
+    border-left: 6px solid #61aede;
+    padding-left: 10px;
+}
+
+.round2 {
+    border: 2px solid #7da6ff;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+#about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #b4d7f8;
+    box-shadow: 0 0 25px #6fa8ff;
+    margin: 20px auto;
+    display: block;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.card {
+    background: linear-gradient(145deg, #1f2a44, #2c3e66);
+    padding: 15px 20px;
+    border: 2px solid #7da6ff;
+    border-radius: 12px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.05);
+}
+
+p.custom-margin {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-right: 80px;
+    margin-left: 80px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(17, 17, 17, 0.9);
+    border-top: 1px solid #333;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Ashley Gail L. Isidoro</h1>
+<p>BS Information Technology MAA - 2nd Year</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#hobbies">Hobbies</a>
+<a href="#favorites">Favorites</a>
+<a href="#contact">Contact</a>
+<a href="about.html">More</a>
+</nav>
+
+<section id="about" class="groove round2">
+<h2>About Me</h2>
+<img src="myphoto.jpg" alt="My Photo">
+<p class="custom-margin">
+Hi! I'm Ashley Gail L. Isidoro, a 2nd year student pursuing a Bachelor of Science in Information Technology.
+</p>
+<p>I'm currently exploring web development and programming.</p>
+</section>
+
+<section id="hobbies" class="ridge left-border">
+<h2>My Hobbies</h2>
+<div class="cards">
+  <div class="card one">Traveling</div>
+  <div class="card two">Photography</div>
+  <div class="card three">Gaming</div>
+  <div class="card">Cooking & Baking</div>
+</div>
+</section>
+
+<section id="favorites" class="left-border">
+<h2>Favorite Websites</h2>
+<ol>
+<li><a href="https://www.weverse.com" target="_blank">Weverse</a></li>
+<li><a href="https://www.instagram.com" target="_blank">Instagram</a></li>
+<li><a href="https://www.x.com" target="_blank">X</a></li>
+</ol>
+</section>
+
+<section id="contact" class="left-border">
+<h2>Contact Me</h2>
+<p>Email: ashley@example.com</p>
+<p>Phone: 09123456789</p>
+</section>
+
+<footer>
+<p>&copy; 2026 Ashley Gail L. Isidoro</p>
+</footer>
+
+</body>
+</html>

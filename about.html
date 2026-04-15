@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>More About Me</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
+        url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: #0d0d0d;
+    color: #e6e6fa;
+}
+
+/* HEADER */
+header {
+    background-color: rgba(20, 20, 20, 0.9);
+    text-align: center;
+    padding: 30px;
+    border-bottom: 2px solid #7790d6;
+    backdrop-filter: blur(6px);
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 0;
+}
+
+header p {
+    font-size: 18px;
+    color: #a2b4c8;
+}
+
+/* NAV */
+nav {
+    background-color: rgba(17, 17, 17, 0.9);
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(6px);
+}
+
+nav a {
+    color: #e6e6fa;
+    margin: 0 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #2a3d66;
+    color: #ffffff;
+}
+
+/* SECTIONS */
+section {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: rgba(26, 26, 26, 0.85);
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+    animation: fadeIn 0.8s ease-in;
+}
+
+section:hover {
+    transform: translateY(-6px);
+}
+
+h2 {
+    color: #b4d7f8;
+    font-size: 28px;
+}
+
+p, li {
+    font-size: 18px;
+}
+
+/* IMAGE (optional if you want to add another pic later) */
+img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #b4d7f8;
+    box-shadow: 0 0 20px #6fa8ff;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(17, 17, 17, 0.9);
+    border-top: 1px solid #333;
+    font-size: 14px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<h1>More About Me</h1>
+<p>Ashley Gail L. Isidoro</p>
+</header>
+
+<!-- NAV -->
+<nav>
+<a href="index.html">Home</a>
+<a href="#skills">Skills</a>
+<a href="#goals">Goals</a>
+</nav>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>My Skills</h2>
+<ul>
+<li>HTML & CSS (Beginner)</li>
+<li>Web Design</li>
+<li>Creative Thinking</li>
+<li>Drawing & Painting</li>
+<li>Cooking & Baking</li>
+</ul>
+</section>
+
+<!-- GOALS -->
+<section id="goals">
+<h2>My Goals</h2>
+<p>
+I want to become a professional web developer and create visually appealing and user-friendly websites.
+</p>
+<p>
+I also aim to continuously improve my programming skills and explore more technologies in the IT field.
+</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>&copy; 2026 Ashley Gail L. Isidoro</p>
+</footer>
+
+</body>
+</html>
